@@ -1,0 +1,51 @@
+{
+  "products": [
+    {
+      "name": "pegasus",
+      "brand": "nike",
+      "gender": "Men",
+      "price": 12300,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/c/d/cd7f033Nike-HQ2592-023_1.jpg?rnd=20200526195200&tr=w-1536",
+      "id": "idpdPYa"
+    },
+    {
+      "name": "qwertyu",
+      "brand": "tyuiop",
+      "gender": "Women",
+      "price": 12345678,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/1/8/188c1c5Nike-IB1881-601_1.jpg?rnd=20200526195200&tr=w-1536",
+      "id": "oWDj8aM"
+    },
+    {
+      "name": "tyuiop",
+      "brand": "sdfgh",
+      "gender": "Men",
+      "price": 9999999,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/6/8/6878d01Nike-IM2541-202_1.jpg?rnd=20200526195200&tr=w-1536",
+      "id": "M1pFeBg"
+    }
+  ],
+  "cart": [
+    {
+      "productId": "idpdPYa",
+      "name": "pegasus",
+      "brand": "nike",
+      "gender": "Men",
+      "price": 12300,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/c/d/cd7f033Nike-HQ2592-023_1.jpg?rnd=20200526195200&tr=w-1536",
+      "id": 2
+    }
+  ],
+  "wishlist": [
+    {
+      "productId": "idpdPYa",
+      "name": "pegasus",
+      "brand": "nike",
+      "gender": "Men",
+      "price": 12300,
+      "image": "https://adn-static1.nykaa.com/nykdesignstudio-images/pub/media/catalog/product/c/d/cd7f033Nike-HQ2592-023_1.jpg?rnd=20200526195200&tr=w-1536",
+      "id": 2
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
